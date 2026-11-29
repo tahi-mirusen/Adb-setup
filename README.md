@@ -8,7 +8,6 @@ Windows で Android Debug Bridge（ADB）をセットアップ・アンインス
 - `adb-setup-en.ps1`：セットアップ用（英語版）
 - `adb-uninstall-ja.ps1`：アンインストール用（日本語版）
 - `adb-uninstall-en.ps1`：アンインストール用（英語版）
-- `platform-tools.zip`：同梱の ZIP ファイル
 
 ## 必要なもの
 
@@ -73,7 +72,6 @@ PowerShell scripts for setting up and uninstalling Android Debug Bridge (ADB) on
 - `adb-setup-en.ps1`: Setup script (English)
 - `adb-uninstall-ja.ps1`: Uninstall script (Japanese)
 - `adb-uninstall-en.ps1`: Uninstall script (English)
-- `platform-tools.zip`: Included ZIP archive; not used in the steps below
 
 ## Requirements
 
